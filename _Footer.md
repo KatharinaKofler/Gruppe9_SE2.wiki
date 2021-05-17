@@ -1,17 +1,17 @@
-**Architekt:**
-_Verantwortliche:_
+`**Architekt:**`
+`_Verantwortliche:_`
 Katharina Kofler
-_Stellvertreterin:_
+`_Stellvertreterin:_`
 Carina Deutschl
 
-**User Interface:**
-_Verantwortliche:_
+`**User Interface:**`
+`_Verantwortliche:_`
 Jana Kampfmeier
-_Stellvertreterin:_
+`_Stellvertreterin:_`
 Katharina Kofler
 
-**Tester:**
-_Verantwortliche:_
+`**Tester:**`
+`_Verantwortliche:_`
 Lydia Schönberg
 _Stellvertreter:_
 Florian Krainz
@@ -20,7 +20,7 @@ Florian Krainz
 **Dokumentation:**
 _Verantwortliche:_
 Carina Deutschl
-__Stellvertreterin:__
+_Stellvertreterin:_
 Jana Kampfleiter
 
 **Developer:**
