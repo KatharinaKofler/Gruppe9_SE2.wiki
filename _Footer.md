@@ -1,36 +1,35 @@
-Architekt:
-Verantwortliche:
+**Architekt:**
+_Verantwortliche:_
 Katharina Kofler
-Stellvertreterin:
+_Stellvertreterin:_
 Carina Deutschl
 
-User Interface
-Verantwortliche:
+**User Interface:**
+_Verantwortliche:_
 Jana Kampfmeier
-Stellvertreterin:
+_Stellvertreterin:_
 Katharina Kofler
 
-Tester
-Verantwortliche:
+**Tester:**
+_Verantwortliche:_
 Lydia Schönberg
-Stellvertreter:
+_Stellvertreter:_
 Florian Krainz
 
 
-Dokumentation
-Verantwortliche:
+**Dokumentation:**
+_Verantwortliche:_
 Carina Deutschl
-Stellvertreterin:
+__Stellvertreterin:__
 Jana Kampfleiter
 
-Developer
-Verantwortlicher:
+**Developer:**
+_Verantwortlicher:_
 Florian Krainz
-Stellvertreterin:
+_Stellvertreterin:_
 Jana Kampfmeier
 
-Continous Integration
-Verantwortliche:
-Stellvertreterin:
+**Continous Integration:**
+_Verantwortliche_
 Lydia Schönberg
 
