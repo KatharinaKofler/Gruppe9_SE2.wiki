@@ -6,5 +6,5 @@ Die Netzwerkkommunikation wird mittels zentralem Server umgesetzt.
 
 
 ***
-DEMO Video:
+Demo Video:
 https://www.youtube.com/watch?v=cTkaJDTueJ8
