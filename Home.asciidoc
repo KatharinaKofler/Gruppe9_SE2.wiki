@@ -7,7 +7,6 @@ Dieser verwendet eine Postgres-Datenbank für die Nutzer Accounts zum Registrier
 Die HTTP-Requests sind am Frontend mit Retrofit und die Socketverbindung mit Socket.io implementiert.
 
 Am Backend wurde ein node.js express-Server verwendet, der auch Socket.io nutzt.
-
 Dieser wird auf Heroku gehosted.
 
 
