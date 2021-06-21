@@ -5,3 +5,6 @@ Dieses Projekt implementiert die gesamte Funktionalität des Brettspiels Azul al
 Die Netzwerkkommunikation wird mittels zentralem Server umgesetzt.
 
 
+***
+DEMO Video:
+https://www.youtube.com/watch?v=cTkaJDTueJ8
