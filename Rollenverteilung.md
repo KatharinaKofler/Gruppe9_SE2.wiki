@@ -7,10 +7,7 @@ User Interface: Jana Kampfmeier, Katharina Kofler
 Tester: Lydia Schönberg, Florian Krainz
 ***
 
-Dokumentation: Carina Deutschl
+Dokumentation: Carina Deutschl, Lydia Schönberg
 ***
 
 Developer: Florian Krainz, Jana Kampfmeier
-***
-
-Continous Integration: Lydia Schönberg
